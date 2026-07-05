@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use ChemField in your research, please cite it as below."
+title: "ChemField: an open-source stack for hydrometallurgy and leaching data"
+type: software
+authors:
+  - family-names: Hauwert
+    given-names: Edwin
+version: 0.0.1
+date-released: 2026-07-05
+license: Apache-2.0
+repository-code: "https://github.com/ChemField/chemfield"
+url: "https://chemfield.github.io"
+keywords:
+  - hydrometallurgy
+  - leaching
+  - mass balance
+  - chemistry
